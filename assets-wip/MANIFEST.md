@@ -51,7 +51,6 @@ World size 4096x3072. Camera zoom 0.64. Sprites are anchored at the base, depth-
 | sprites/tree1.png | 720x880 | 746500 | painted sprite (transparent PNG, tex7), base-anchored | see LAYERS.md anchors | https://raw.githubusercontent.com/BulukuDreamStudio/forest-wander-assets/main/assets-wip/sprites/13-tree1.png |
 | sprites/tree2.png | 720x880 | 446022 | painted sprite (transparent PNG, tex7), base-anchored | see LAYERS.md anchors | https://raw.githubusercontent.com/BulukuDreamStudio/forest-wander-assets/main/assets-wip/sprites/14-tree2.png |
 | sprites/tree3.png | 720x880 | 729823 | painted sprite (transparent PNG, tex7), base-anchored | see LAYERS.md anchors | https://raw.githubusercontent.com/BulukuDreamStudio/forest-wander-assets/main/assets-wip/sprites/15-tree3.png |
+| trees/bigtree.png | 1100x1000 | 294446 | big tree | Existing big-tree layer retained for the current build. | https://raw.githubusercontent.com/BulukuDreamStudio/forest-wander-assets/main/assets-wip/trees/10-bigtree.png |
 
 Note: tex7 replaced the older code-drawn rock/tree/bush files; the sprites/ folder is the current art. ground/floor_base_tile.jpg is the new generated dusk forest floor.
-
-| trees/bigtree.png | 1100x1000 | 294446 | big tree | Existing big-tree layer retained for the current build. | https://raw.githubusercontent.com/BulukuDreamStudio/forest-wander-assets/main/assets-wip/trees/10-bigtree.png |
